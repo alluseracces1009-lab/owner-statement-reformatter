@@ -350,4 +350,10 @@ with st.container(border=True):
             st.download_button("⬇️ Download Schedule E (CSV)", core.to_csv_bytes(sched_e),
                                file_name=f"{stem}_schedule_e.csv", mime="text/csv", on_click=track, args=("download",))
 
+        st.write("")
+        st.info("**Doing this for every owner, every month?** "
+                "I'm building a version that handles all your owners in one upload. "
+                "Early users get founding pricing.")
+        st.link_button("Join early access →", "https://forms.gle/dEEgAp2SgXQ5SD89A")
+
 st.markdown(ui.footer(), unsafe_allow_html=True)
